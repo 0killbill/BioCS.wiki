@@ -1,8 +1,6 @@
 ![photo_2024-10-23_11-32-08](https://github.com/user-attachments/assets/37c7f359-4f9f-4d05-9a67-c161f155931c)
-Клієнтом для застосунку виступає веб-сторінка з можливістю вводити запит до системи комп'ютерної математики. (по типу https://live.sympy.org/ чи вольфрам альфа)
-На початковому етапі більшість обчислень буде відбуватись на стороні сервера, але поступово буде переноситись на сторону клієнта, в тому числі, можливо, за допомогою технології WASM.
+The client for the application is a web page with the ability to enter a query to the computer mathematics system. (like https://live.sympy.org/ or tungsten alpha) At the initial stage, most of the calculations will take place on the server side, but gradually it will be transferred to the client side, including possibly using WASM technology.
 
-Зі сторони сервера планується використовувати контейнеризацію Docker, де буде запущено веб-сервер що буде приймати запити від клієнта, поміщувати в чергу і потім запускати програму на ocaml з можливістю повідомити сповіщенням про результат.
-В своїй архітектурі система на OCaml буде містити підсистеми для серіалізації і десеріалізації різного представлення (до прикладу, з символьного в дерево і навпаки, різноманітні можливості візуалізації в тому ж latex).
+On the server side, it is planned to use Docker containerization, where a web server will be launched that will receive requests from the client, place them in a queue and then run the program on ocaml with the possibility of notifying about the result. In its architecture, the OCaml system will contain subsystems for serialization and deserialization of various representations (for example, from symbolic to tree and vice versa, various visualization possibilities in the same latex).
 
-Актуальність розробки системи комп'ютерної алгебри випливає з академічних міркувань для вивчення того як вони організовані
+The relevance of developing a computer algebra system stems from academic considerations for studying how they are organized
